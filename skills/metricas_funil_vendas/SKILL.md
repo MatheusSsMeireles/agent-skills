@@ -1,3 +1,8 @@
+---
+name: metricas_funil_vendas
+description: Medir conversão, ticket médio, custo por cliente, valor do cliente, reembolso e lucro de produtos digitais, afiliados e serviços.
+---
+
 # Métricas e economia do funil de vendas
 
 Use para saber se ebook, afiliado, grupo de WhatsApp, anúncio ou serviço está dando dinheiro ou só movimento.

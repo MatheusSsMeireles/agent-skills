@@ -1,3 +1,8 @@
+---
+name: funil_produtos_digitais_br
+description: Criar ebooks e produtos digitais de baixo valor com order bump, upsell, downsell e backend de serviço, além de ofertas de afiliado e grupos de WhatsApp com opt-in e publicidade identificada.
+---
+
 # Funil de produtos digitais e afiliados no Brasil
 
 Use quando usuário quiser criar ebook, checklist, template ou outro produto digital de baixo valor, montar order bump, upsell, downsell, oferta de afiliado, grupo de WhatsApp de ofertas ou página de vendas.

@@ -1,3 +1,8 @@
+---
+name: pptx_presentations
+description: Criar, editar e analisar apresentações PowerPoint com estrutura, design e verificação visual dos slides. Use para pptx, apresentacao, slides, deck comercial, proposta em slides, powerpoint.
+---
+
 # Apresentações PPTX
 
 Adaptado de github.com/anthropics/skills, skill pptx, Apache 2.0. Metodologia resumida com palavras próprias. Confira o ambiente antes: LibreOffice ajuda a converter e revisar, e a biblioteca python-pptx pode precisar ser instalada no projeto, com aviso.

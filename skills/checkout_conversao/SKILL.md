@@ -1,3 +1,8 @@
+---
+name: checkout_conversao
+description: Reduzir atrito em página de vendas e checkout, recuperar abandono com consentimento e testar conversão, bump e upsell sem quebrar confiança.
+---
+
 # Checkout e conversão
 
 Use para página de vendas, checkout, recuperação de abandono e teste de conversão de produto digital ou serviço.

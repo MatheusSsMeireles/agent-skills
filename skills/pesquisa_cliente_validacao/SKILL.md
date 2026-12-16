@@ -1,3 +1,8 @@
+---
+name: pesquisa_cliente_validacao
+description: Descobrir dor real, voz do cliente e disposição de pagar antes de criar ebook, produto digital, serviço ou oferta de afiliado, com Jobs to Be Done, Mom Test e smoke test.
+---
+
 # Pesquisa de cliente e validação de produto
 
 Use antes de criar ebook, curso, template, serviço ou oferta de afiliado, para descobrir se a dor é real e se alguém pagaria.

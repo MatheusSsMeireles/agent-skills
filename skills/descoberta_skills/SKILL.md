@@ -1,3 +1,8 @@
+---
+name: descoberta_skills
+description: 'Procurar skills prontas para uma tarefa: primeiro no catálogo interno e nas skills próprias, depois nas referências salvas pelo usuário e só então no skills.sh e repositórios conhecidos, avaliando fonte, licença e conteúdo antes de recomendar incorporar adaptada.'
+---
+
 # Descoberta de skills (Find Skills adaptada)
 
 Use quando o usuário perguntar se existe skill para uma tarefa, pedir para procurar

@@ -1,3 +1,8 @@
+---
+name: seo_tecnico_schema
+description: Auditoria técnica de site (indexação, Search Console, velocidade, mobile, títulos, links internos, duplicidade e redirecionamentos) e schema de empresa, serviço, FAQ e produto, casando com a ai_seo e com o SEO tradicional no Google Search Console.
+---
+
 # SEO técnico e dados estruturados (schema)
 
 Use para auditar e corrigir a parte técnica de um site aparecer no Google:

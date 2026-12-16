@@ -1,3 +1,8 @@
+---
+name: marketing_growth
+description: Planejar marketing, copy, conteúdo social, conversão, oferta e experimentos com medição. Use para marketing, copywriting, pauta de posts, legenda, cro, conversao, oferta, lancamento, estrategia de conteudo.
+---
+
 # Marketing e Crescimento
 
 Adaptado de github.com/coreyhaines31/marketingskills, MIT. Metodologia resumida com palavras próprias, escolhendo as frentes úteis para empresa pequena de serviço e perfil pessoal, sem importar as dezenas de skills do repositório.

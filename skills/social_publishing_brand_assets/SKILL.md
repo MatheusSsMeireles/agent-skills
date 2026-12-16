@@ -1,3 +1,8 @@
+---
+name: social_publishing_brand_assets
+description: Amendment to Social Publishing covering original brand files, per image verification, series video theme, voice, motion and caption checks, text box alignment, and exact profile surface confirmation before approval.
+---
+
 # Social Publishing Brand Assets and Media Checks
 
 This amendment applies when a social post image carries a brand logo, monogram, signature or other ready-made brand mark, when an image carries text in boxes or cards, when you produce a narrated short video for a series, and when you align a profile surface such as a bio, pinned post, cover or profile photo. It corrects the media creation step in Social Publishing, which otherwise allows generated media without saying how brand marks, text layout, series format rules including caption placement, and profile surfaces must be verified before approval.

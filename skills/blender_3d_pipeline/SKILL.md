@@ -1,3 +1,8 @@
+---
+name: blender_3d_pipeline
+description: Planejar e executar cenas 3D no Blender por script Python, com modelagem, material, luz, câmera, render e exportação. Use para blender, 3d, render 3d, mascote 3d, cena tridimensional, modelagem.
+---
+
 # Blender 3D Pipeline
 
 Adaptado de github.com/EL4CTEO/blender-skills, MIT. Metodologia resumida com palavras próprias. O Blender é gratuito e open source, mas NÃO está instalado no ambiente de execução e não há GPU garantida. Antes de prometer render, confirme a instalação ou proponha instalar, avisando tamanho e tempo. Render pesado pode precisar rodar no ambiente real do usuário.

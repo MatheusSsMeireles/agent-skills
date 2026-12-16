@@ -1,3 +1,8 @@
+---
+name: linkedin_posts
+description: Posts de LinkedIn de perfil pessoal e de empresa, com marcas e vozes separadas, prova visual sem bastidor real cobrado, gancho nas duas primeiras linhas e link no primeiro comentário.
+---
+
 # LinkedIn Posts — perfil pessoal e empresa
 
 A partir de pesquisa de benchmarks 2026 (Buffer, Socialinsider, AuthoredUp, van der Blom) resumida com palavras próprias. Usar junto de social_content_performance, social_publishing (+ social_publishing_brand_assets) e marketing_growth.

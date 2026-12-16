@@ -1,3 +1,8 @@
+---
+name: plano_e_revisao_dev
+description: 'Antes de construir ou corrigir sistema próprio ou de cliente: clareza do pedido com caminhos e trade-off, plano em tarefas pequenas com como conferir, teste que prova, depuração por causa raiz e revisão antes de declarar pronto. Pedaços adaptados do Superpowers, sem fluxo obrigatório.'
+---
+
 # Plano, depuração e revisão de desenvolvimento
 
 Use antes de construir ou corrigir algo no um sistema de atendimento multicanal, no um produto de biolinks, em sistema de

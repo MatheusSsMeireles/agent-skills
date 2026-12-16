@@ -1,3 +1,8 @@
+---
+name: pronuncia_pt_br_tts
+description: 'Calibrar pronúncia de narração em português brasileiro antes de gerar áudio: texto falado fonético separado da legenda, siglas soletradas, estrangeirismos abrasileirados, nomes estrangeiros, números por extenso e teste da frase de risco. Use para pronúncia, narração, voz, TTS, reels falado, podcast e áudio em pt-BR.'
+---
+
 # Pronúncia pt-BR para TTS e narração
 
 Calibrar a pronúncia de qualquer narração em português brasileiro antes de gerar o áudio final. Vale para reels, TikTok, YouTube, podcast, atendimento e mensagem de voz.

@@ -1,3 +1,8 @@
+---
+name: comment_dm_lead_delivery
+description: Design and test a keyword comment to direct message delivery flow by verifying the reachable channel, the executor and its real capabilities on each account before promising gates or file delivery.
+---
+
 # Comment to DM Lead Delivery
 
 Use this when a post invites people to comment a keyword to receive a file, checklist, link or other material, and when designing, configuring or testing the delivery flow behind that call to action.

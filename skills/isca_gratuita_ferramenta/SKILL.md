@@ -1,3 +1,8 @@
+---
+name: isca_gratuita_ferramenta
+description: Criar isca ou ferramenta gratuita que gera contato com consentimento (LGPD, opt-in, publicidade identificada), ligando a fluxo de palavra-chave por DM e a ferramenta gratuita limitada, com entrega antes do pedido e medição isca, conversa e cliente.
+---
+
 # Isca gratuita e ferramenta gratuita
 
 Use para criar material ou ferramenta gratuita que gera contato com

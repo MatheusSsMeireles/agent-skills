@@ -1,3 +1,8 @@
+---
+name: ai_seo
+description: 'Fazer site, empresa e conteúdo serem citados nas respostas de IA (AI Overviews, ChatGPT, Perplexity, Gemini): medir citação atual, acesso de crawlers, bloco de resposta extraível, estrutura e schema, autoridade fora do site e correção do que a IA diz errado, sem promessa de aparecer.'
+---
+
 # AI SEO (visibilidade nas respostas de IA)
 
 Use quando o usuário quiser que o site, a empresa ou o conteúdo dele apareça e

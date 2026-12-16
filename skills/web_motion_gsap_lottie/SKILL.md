@@ -1,3 +1,8 @@
+---
+name: web_motion_gsap_lottie
+description: Animar interfaces web com GSAP, ScrollTrigger e Lottie, com easing, timeline e respeito a movimento reduzido. Use para animacao web, gsap, scrolltrigger, lottie, microinteracao, transicao de tela, motion design.
+---
+
 # Web Motion GSAP e Lottie
 
 Adaptado de github.com/greensock/gsap-skills e github.com/LottieFiles/motion-design-skill, ambos MIT. Metodologia resumida com palavras próprias. GSAP é gratuito para uso comum, inclusive comercial, nos termos atuais da GreenSock. Confira antes de redistribuir a biblioteca.

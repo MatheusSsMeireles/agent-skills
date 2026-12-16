@@ -1,3 +1,8 @@
+---
+name: medicao_testes_ab
+description: Plano de medição com evento, métrica principal e de guarda, e experimento com hipótese escrita antes, amostra realista para conta pequena e decisão repetir, ajustar ou descartar contra a mediana da própria conta, sem inventar significância estatística.
+---
+
 # Medição e testes A/B
 
 Use para decidir com número, e não com achismo, se um post, página, oferta,

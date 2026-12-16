@@ -1,3 +1,8 @@
+---
+name: webapp_testing_playwright
+description: Testar aplicação web em navegador real com Playwright, capturas, fluxos e verificação responsiva. Use para testar site, webapp testing, playwright, teste de tela, conferir responsivo, captura de tela de sistema.
+---
+
 # Teste de Web App com Playwright
 
 Adaptado de github.com/anthropics/skills, skill webapp-testing, Apache 2.0. Metodologia resumida com palavras próprias. O Playwright não está instalado no ambiente de execução, mas há Chromium do sistema. Instale Playwright só no projeto, com aviso de tamanho, ou use o Chromium headless para captura simples.

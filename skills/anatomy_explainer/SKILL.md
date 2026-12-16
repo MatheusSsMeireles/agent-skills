@@ -1,3 +1,8 @@
+---
+name: anatomy_explainer
+description: Explicar como algo funciona desenhando a máquina isométrica que faz aquilo, interativa e com números verdadeiros. Use para explicar como funciona, diagrama explicativo, ilustracao tecnica, figura interativa, anatomy, explainer.
+---
+
 # Anatomy Explainer
 
 Adaptado de skills.wheresryan.sh/anatomy, MIT para a skill e para as figuras. Metodologia resumida com palavras próprias, sem copiar o código nem as figuras do autor.

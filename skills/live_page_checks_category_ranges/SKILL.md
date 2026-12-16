@@ -1,3 +1,8 @@
+---
+name: live_page_checks_category_ranges
+description: Amendment to Price and Stock Checks for category and upgrade-list watches, keeping several stores and models in scope and reporting a confirmed price range instead of one store price.
+---
+
 # Category Price Ranges and Watches
 
 This amendment applies when a price check or watch covers a category, an upgrade list or a functional need rather than one exact product at one known store. The base skill still governs reading a specific product page.

@@ -1,3 +1,8 @@
+---
+name: oferta_copy_precificacao
+description: Criar oferta vendável, copy por nível de consciência, preço, order bump, upsell e downsell para produtos digitais, serviços e afiliados, sem promessa falsa.
+---
+
 # Oferta, copy e precificação
 
 Use para transformar dor validada em oferta vendável, página, anúncio, mensagem de WhatsApp, order bump, upsell e downsell.

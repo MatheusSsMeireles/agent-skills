@@ -1,3 +1,8 @@
+---
+name: remotion_video
+description: Criar e renderizar vídeos programáticos com Remotion e React, como reels, vinhetas, legendas animadas e vídeos de dados. Use para video programatico, remotion, reels animado, motion graphics em codigo, renderizar video, captions animadas.
+---
+
 # Remotion Video
 
 Adaptado de github.com/remotion-dev/skills (metodologia resumida com palavras próprias). O Remotion em si tem licença própria, não é MIT: uso comercial pode exigir licença paga conforme tamanho da empresa e uso. Avise o usuário e confira os termos atuais em remotion.dev antes de uso comercial para clientes. Nunca compre licença nem abra checkout sem aprovação explícita.

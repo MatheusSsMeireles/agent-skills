@@ -1,3 +1,8 @@
+---
+name: frontend_ui_design
+description: Desenhar e construir interfaces web com direção visual própria, sistema de design, acessibilidade e responsividade. Use para frontend design, ui ux, tela nova, landing page, dashboard, design system, melhorar visual do site ou sistema.
+---
+
 # Frontend e UI Design
 
 Adaptado de github.com/anthropics/skills, skill frontend-design, Apache 2.0, e de github.com/nextlevelbuilder/ui-ux-pro-max-skill, MIT. Metodologia resumida com palavras próprias, sem copiar os bancos de dados do repositório.

@@ -1,3 +1,8 @@
+---
+name: onboarding_retencao_assinatura
+description: Ativar assinante ou cliente novo com primeiro valor rápido e checklist de implantação, e prevenir cancelamento com sinais de risco, contato humano, pausa ou redução antes de cancelar, para sistemas por assinatura e serviço recorrente, sem dark pattern.
+---
+
 # Onboarding e retenção de assinatura
 
 Use quando alguém assina ou contrata algo recorrente — um sistema de atendimento multicanal,

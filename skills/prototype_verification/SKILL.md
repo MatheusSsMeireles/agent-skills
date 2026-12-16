@@ -1,3 +1,8 @@
+---
+name: prototype_verification
+description: Verify a prototype or build in the browser across personas, counts, interactions and period carryover before claiming it is complete.
+---
+
 # Prototype Verification
 
 Use this skill when you build or revise a prototype, mockup or app and are about to tell the user it is done, complete or ready for review. It replaces syntax checks and code reading with checks in the running thing itself.

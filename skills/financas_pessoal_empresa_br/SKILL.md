@@ -1,3 +1,8 @@
+---
+name: financas_pessoal_empresa_br
+description: Orientar fluxo de caixa, dívidas, reserva, custos pessoais e da empresa e precificação de serviços no Brasil, com dicas práticas a partir dos números reais do usuário.
+---
+
 # Finanças pessoais e da empresa no Brasil
 
 ## Comece pelos números reais

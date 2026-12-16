@@ -1,3 +1,8 @@
+---
+name: generative_canvas_art
+description: Criar arte generativa com p5.js e peças visuais de canvas com direção de arte própria, para fundos, capas e posts. Use para arte generativa, algorithmic art, canvas design, fundo abstrato, capa, poster, arte em codigo.
+---
+
 # Arte Generativa e Canvas Design
 
 Adaptado de github.com/anthropics/skills, skills algorithmic-art e canvas-design, Apache 2.0. Metodologia resumida com palavras próprias.

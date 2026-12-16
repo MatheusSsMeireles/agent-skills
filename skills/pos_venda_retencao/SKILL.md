@@ -1,3 +1,8 @@
+---
+name: pos_venda_retencao
+description: Entregar bem, ativar comprador, reduzir reembolso e criar recompra, indicação e próximo degrau de produto ou serviço.
+---
+
 # Pós-venda, retenção e recompra
 
 Use depois da venda de ebook, produto digital, serviço ou assinatura para reduzir reembolso e aumentar recompra e indicação.
