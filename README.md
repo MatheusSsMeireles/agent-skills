@@ -36,7 +36,26 @@ npx skills add MatheusSsMeireles/agent-skills --skill tecnica-feynman-contabilid
 
 O instalador pergunta em qual agente quer instalar. Para pegar qualquer outra skill sozinha, troque os nomes depois de `--skill` pelo nome da pasta no índice abaixo.
 
-### 2. Só as pastas, sem instalar ferramenta
+### 2. Todas, menos advocacia e contabilidade
+
+As outras 36 skills da coleção, sem as 4 setoriais de advocacia e contabilidade:
+
+```bash
+npx skills add MatheusSsMeireles/agent-skills --skill \
+  ai_seo anatomy_explainer blender_3d_pipeline checkout_conversao \
+  client_platform_evaluation comment_dm_lead_delivery contexto_produto_marketing \
+  descoberta_skills financas_pessoal_empresa_br frontend_ui_design \
+  funil_produtos_digitais_br generative_canvas_art isca_gratuita_ferramenta \
+  lgpd_skills linkedin_posts live_page_checks_category_ranges marketing_growth \
+  medicao_testes_ab metricas_funil_vendas oferta_copy_precificacao \
+  onboarding_retencao_assinatura pesquisa_cliente_validacao plano_e_revisao_dev \
+  pos_venda_retencao pptx_presentations principio_kiss_desenvolver \
+  pronuncia_pt_br_tts prototype_verification remotion_video seo_tecnico_schema \
+  social_publishing_brand_assets subscription_audit tecnica_feynman_explicar \
+  universal_network_architect web_motion_gsap_lottie webapp_testing_playwright
+```
+
+### 3. Só as pastas, sem instalar ferramenta
 
 Baixar só as duas pastas de advocacia, com o Git:
 
@@ -54,9 +73,17 @@ cd agent-skills
 git sparse-checkout set skills/tecnica-feynman-contabilidade skills/principio-kiss-contabilidade
 ```
 
+Todas, menos advocacia e contabilidade: o jeito mais simples é clonar raso e apagar as 4 pastas setoriais. O primeiro comando baixa o repositório sem o histórico antigo, o segundo entra na pasta e o terceiro remove só as skills de advocacia e contabilidade, deixando as outras 36:
+
+```bash
+git clone --depth 1 https://github.com/MatheusSsMeireles/agent-skills.git
+cd agent-skills
+rm -rf skills/tecnica-feynman-advocacia skills/principio-kiss-advocacia skills/tecnica-feynman-contabilidade skills/principio-kiss-contabilidade
+```
+
 Depois, copie as pastas baixadas para o diretório de skills do seu agente.
 
-### 3. A coleção inteira
+### 4. A coleção inteira
 
 ```bash
 npx skills add MatheusSsMeireles/agent-skills
