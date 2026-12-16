@@ -1,0 +1,5 @@
+name: "principio-kiss-contabilidade"
+title: "Princípio KISS para Contabilidade"
+description: "Organizar escritório de contabilidade do jeito mais simples que funciona, cortando passo, ferramenta e relatório desnecessário sem cortar prazo fiscal, conferência, sigilo, LGPD e responsabilidade técnica."
+category: "Contabilidade"
+include_in_prompt: true

@@ -16,7 +16,59 @@ Por **Matheus Meireles** (Meireles Solution). São instruções de trabalho em p
 3. Combine skills quando a tarefa cruzar áreas: contexto de produto antes de marketing, medição antes de concluir que um teste funcionou, plano e revisão antes de declarar algo pronto.
 4. Nenhuma skill autoriza instalar pacote ou rodar script de terceiro sozinha. Confira fonte, licença e conteúdo antes de incorporar qualquer coisa.
 
-## Índice das 36 skills
+## Pegar só um conjunto
+
+Não precisa baixar a coleção inteira. Do mais simples ao mais complexo:
+
+### 1. Só advocacia ou só contabilidade, com o instalador de skills
+
+Só as duas de advocacia:
+
+```bash
+npx skills add MatheusSsMeireles/agent-skills --skill tecnica-feynman-advocacia principio-kiss-advocacia
+```
+
+Só as duas de contabilidade:
+
+```bash
+npx skills add MatheusSsMeireles/agent-skills --skill tecnica-feynman-contabilidade principio-kiss-contabilidade
+```
+
+O instalador pergunta em qual agente quer instalar. Para pegar qualquer outra skill sozinha, troque os nomes depois de `--skill` pelo nome da pasta no índice abaixo.
+
+### 2. Só as pastas, sem instalar ferramenta
+
+Baixar só as duas pastas de advocacia, com o Git:
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/MatheusSsMeireles/agent-skills.git
+cd agent-skills
+git sparse-checkout set skills/tecnica-feynman-advocacia skills/principio-kiss-advocacia
+```
+
+Só as duas de contabilidade:
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/MatheusSsMeireles/agent-skills.git
+cd agent-skills
+git sparse-checkout set skills/tecnica-feynman-contabilidade skills/principio-kiss-contabilidade
+```
+
+Depois, copie as pastas baixadas para o diretório de skills do seu agente.
+
+### 3. A coleção inteira
+
+```bash
+npx skills add MatheusSsMeireles/agent-skills
+```
+
+Ou clone o repositório completo:
+
+```bash
+git clone https://github.com/MatheusSsMeireles/agent-skills.git
+```
+
+## Índice das 40 skills
 
 ### Método de trabalho
 
@@ -71,6 +123,20 @@ Por **Matheus Meireles** (Meireles Solution). São instruções de trabalho em p
 - [`lgpd_skills`](skills/lgpd_skills/SKILL.md) — **LGPD Skills**. Referência LGPD (Lei 13.709/2018) para pequenas empresas e profissionais: auditoria, mapeamento de dados, bases legais, ROPA, RIPD, DPO/encarregado, direitos do titular, incidentes, retenção, fornecedores e política de privacidade, conferindo norma vigente em fonte oficial. Apoio operacional, não parecer jurídico.
 - [`financas_pessoal_empresa_br`](skills/financas_pessoal_empresa_br/SKILL.md) — **Finanças pessoais e da empresa no Brasil**. Orientar fluxo de caixa, dívidas, reserva, custos pessoais e da empresa e precificação de serviços no Brasil, com dicas práticas a partir dos números reais do usuário.
 - [`subscription_audit`](skills/subscription_audit/SKILL.md) — **Subscription Audit and Cancellation**. Find recurring charges from email and statements, classify who pays and what to keep, and cancel only the services the user approves.
+
+### Advocacia
+
+Conjunto para escritórios de advocacia. Pegar só este conjunto: veja [Pegar só um conjunto](#pegar-só-um-conjunto).
+
+- [`tecnica-feynman-advocacia`](skills/tecnica-feynman-advocacia/SKILL.md) — **Técnica Feynman para Advocacia**. Explicar assuntos jurídicos para clientes, equipe e público com linguagem simples, exemplo concreto e precisão jurídica, sem juridiquês e sem distorcer o Direito, respeitando o Provimento 205/2021 da OAB.
+- [`principio-kiss-advocacia`](skills/principio-kiss-advocacia/SKILL.md) — **Princípio KISS para Advocacia**. Organizar o escritório do jeito mais simples que funciona, cortando passo, ferramenta e documento desnecessário sem cortar sigilo, prazo, prova, ética da OAB e qualidade jurídica.
+
+### Contabilidade
+
+Conjunto para escritórios de contabilidade. Pegar só este conjunto: veja [Pegar só um conjunto](#pegar-só-um-conjunto).
+
+- [`tecnica-feynman-contabilidade`](skills/tecnica-feynman-contabilidade/SKILL.md) — **Técnica Feynman para Contabilidade**. Explicar assuntos contábeis e fiscais para clientes, equipe e público com linguagem simples, exemplo concreto e precisão técnica, sem contabilês e sem distorcer a regra.
+- [`principio-kiss-contabilidade`](skills/principio-kiss-contabilidade/SKILL.md) — **Princípio KISS para Contabilidade**. Organizar o escritório do jeito mais simples que funciona, cortando passo, ferramenta e relatório desnecessário sem cortar prazo fiscal, conferência, sigilo, LGPD e responsabilidade técnica.
 
 ## Fontes e licenças
 

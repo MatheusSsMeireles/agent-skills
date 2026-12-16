@@ -1,0 +1,5 @@
+name: "tecnica-feynman-contabilidade"
+title: "Técnica Feynman para Contabilidade"
+description: "Explicar assuntos contábeis e fiscais para clientes, equipe e público com linguagem simples, exemplo concreto e precisão técnica, sem contabilês e sem distorcer a regra."
+category: "Contabilidade"
+include_in_prompt: true
