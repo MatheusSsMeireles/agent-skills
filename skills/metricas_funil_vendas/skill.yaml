@@ -1,0 +1,5 @@
+name: "metricas_funil_vendas"
+title: "Métricas e economia do funil de vendas"
+description: "Medir conversão, ticket médio, custo por cliente, valor do cliente, reembolso e lucro de produtos digitais, afiliados e serviços."
+category: "Work and knowledge"
+include_in_prompt: true

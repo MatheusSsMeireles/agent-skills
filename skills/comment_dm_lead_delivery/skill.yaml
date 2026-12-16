@@ -1,0 +1,5 @@
+name: comment_dm_lead_delivery
+title: Comment to DM Lead Delivery
+description: Design and test a keyword comment to direct message delivery flow by verifying the reachable channel, the executor and its real capabilities on each account before promising gates or file delivery.
+category: Business
+include_in_prompt: false

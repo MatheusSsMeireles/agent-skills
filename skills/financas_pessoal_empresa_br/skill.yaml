@@ -1,0 +1,5 @@
+name: "financas_pessoal_empresa_br"
+title: "Finanças pessoais e da empresa no Brasil"
+description: "Orientar fluxo de caixa, dívidas, reserva, custos pessoais e da empresa e precificação de serviços no Brasil, com dicas práticas a partir dos números reais do usuário."
+category: "Work and knowledge"
+include_in_prompt: true

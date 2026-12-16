@@ -1,0 +1,5 @@
+name: "blender_3d_pipeline"
+title: "Blender 3D Pipeline"
+description: "Planejar e executar cenas 3D no Blender por script Python, com modelagem, material, luz, câmera, render e exportação. Use para blender, 3d, render 3d, mascote 3d, cena tridimensional, modelagem."
+category: "Work and knowledge"
+include_in_prompt: false

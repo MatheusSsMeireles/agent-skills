@@ -1,0 +1,5 @@
+name: "seo_tecnico_schema"
+title: "SEO técnico e dados estruturados"
+description: "Auditoria técnica de site (indexação, Search Console, velocidade, mobile, títulos, links internos, duplicidade e redirecionamentos) e schema de empresa, serviço, FAQ e produto, casando com a ai_seo e com o SEO tradicional no Google Search Console."
+category: "Business"
+include_in_prompt: true

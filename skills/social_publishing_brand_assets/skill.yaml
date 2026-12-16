@@ -1,0 +1,8 @@
+name: social_publishing_brand_assets
+title: Social Publishing Brand Assets and Media Checks
+description: Amendment to Social Publishing covering original brand files, per image verification, series video theme, voice, motion and caption checks, text box alignment, and exact profile surface confirmation before approval.
+category: Business
+include_in_prompt: false
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7

@@ -1,0 +1,5 @@
+name: "linkedin_posts"
+title: "LinkedIn Posts"
+description: "Posts de LinkedIn de perfil pessoal e de empresa, com marcas e vozes separadas, prova visual sem bastidor real cobrado, gancho nas duas primeiras linhas e link no primeiro comentário."
+category: "Work and knowledge"
+include_in_prompt: true

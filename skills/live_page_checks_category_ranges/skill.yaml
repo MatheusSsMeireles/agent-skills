@@ -1,0 +1,8 @@
+name: live_page_checks_category_ranges
+title: Category Price Ranges and Watches
+description: Amendment to Price and Stock Checks for category and upgrade-list watches, keeping several stores and models in scope and reporting a confirmed price range instead of one store price.
+category: Shopping
+include_in_prompt: false
+amends:
+  skill: live_page_checks
+  reviewed_revision: c1b65e05f3f0d16fbd712b6f8df773cbd32f8fba18706e1f2453888fa61b0370

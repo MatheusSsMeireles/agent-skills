@@ -1,0 +1,5 @@
+name: "plano_e_revisao_dev"
+title: "Plano, depuração e revisão de desenvolvimento"
+description: "Antes de construir ou corrigir sistema próprio ou de cliente: clareza do pedido com caminhos e trade-off, plano em tarefas pequenas com como conferir, teste que prova, depuração por causa raiz e revisão antes de declarar pronto. Pedaços adaptados do Superpowers, sem fluxo obrigatório."
+category: "Work and knowledge"
+include_in_prompt: true

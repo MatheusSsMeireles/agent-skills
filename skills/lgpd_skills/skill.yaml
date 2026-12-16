@@ -1,0 +1,5 @@
+name: "lgpd_skills"
+title: "LGPD Skills"
+description: "Referência LGPD (Lei 13.709/2018) para pequenas empresas e profissionais: auditoria, mapeamento de dados, bases legais, ROPA, RIPD, DPO/encarregado, direitos do titular, incidentes, retenção, fornecedores e política de privacidade, conferindo norma vigente em fonte oficial. Apoio operacional, não parecer jurídico."
+category: "Work and knowledge"
+include_in_prompt: true

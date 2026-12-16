@@ -1,0 +1,5 @@
+name: "principio_kiss_desenvolver"
+title: "Princípio KISS para desenvolver"
+description: "Desenvolver sistema, site, automação, documento e processo do jeito mais simples que resolve: cortar o que o problema não pediu, sem cortar segurança, LGPD, backup, rollback e permissão. Regra de trabalho adotada neste repositório, junto da Técnica Feynman ao explicar."
+category: "Work and knowledge"
+include_in_prompt: true

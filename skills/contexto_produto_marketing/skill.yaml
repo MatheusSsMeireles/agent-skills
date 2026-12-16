@@ -1,0 +1,5 @@
+name: "contexto_produto_marketing"
+title: "Contexto de produto e marketing"
+description: "Arquivo de contexto por frente (empresa, produto, serviço ou perfil) que toda skill de marketing lê antes de trabalhar: produto, público, dor, alternativas, voz do cliente, prova, oferta, preço aprovado e limites, sem misturar marcas."
+category: "Business"
+include_in_prompt: true

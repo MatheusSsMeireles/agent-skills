@@ -1,0 +1,5 @@
+name: "pos_venda_retencao"
+title: "Pós-venda, retenção e recompra"
+description: "Entregar bem, ativar comprador, reduzir reembolso e criar recompra, indicação e próximo degrau de produto ou serviço."
+category: "Work and knowledge"
+include_in_prompt: true

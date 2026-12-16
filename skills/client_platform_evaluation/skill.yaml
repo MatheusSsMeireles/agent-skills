@@ -1,0 +1,5 @@
+name: client_platform_evaluation
+title: Client Platform Evaluation
+description: Evaluate platforms and open source bases for a client build by separating hard constraints from preferences, verifying native versus paid features, pricing the whole delivery, proving finalists with the same scenario and attributing every proposal problem claim to its source.
+category: Business
+include_in_prompt: false

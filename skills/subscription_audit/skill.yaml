@@ -1,0 +1,5 @@
+name: subscription_audit
+title: Subscription Audit and Cancellation
+description: Find recurring charges from email and statements, classify who pays and what to keep, and cancel only the services the user approves.
+category: Finance
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "pptx_presentations"
+title: "Apresentações PPTX"
+description: "Criar, editar e analisar apresentações PowerPoint com estrutura, design e verificação visual dos slides. Use para pptx, apresentacao, slides, deck comercial, proposta em slides, powerpoint."
+category: "Business"
+include_in_prompt: false

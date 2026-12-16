@@ -1,0 +1,5 @@
+name: "medicao_testes_ab"
+title: "Medição e testes A/B"
+description: "Plano de medição com evento, métrica principal e de guarda, e experimento com hipótese escrita antes, amostra realista para conta pequena e decisão repetir, ajustar ou descartar contra a mediana da própria conta, sem inventar significância estatística."
+category: "Business"
+include_in_prompt: true

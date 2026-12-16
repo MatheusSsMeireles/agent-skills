@@ -1,0 +1,5 @@
+name: "universal_network_architect"
+title: "Arquiteto Universal de Redes e Infraestrutura"
+description: "Diagnosticar, planejar e configurar roteadores, firewalls e redes residenciais e empresariais de todas as marcas, load balance/failover, CFTV e rede de computadores, com backup antes, rollback, zero lockout e aprovação explícita antes de alterar."
+category: "Work and knowledge"
+include_in_prompt: true

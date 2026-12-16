@@ -1,0 +1,5 @@
+name: "tecnica_feynman_explicar"
+title: "Técnica Feynman para explicar"
+description: "Explicar qualquer coisa com linguagem simples, exemplo concreto e analogia honesta: escolher o conceito, ensinar como para uma criança, achar as lacunas, simplificar sem distorcer e testar se a pessoa entendeu. Regra de trabalho adotada neste repositório, junto do Princípio KISS ao desenvolver."
+category: "Work and knowledge"
+include_in_prompt: true
