@@ -5,7 +5,7 @@ description: Criar e renderizar vídeos programáticos com Remotion e React, com
 
 # Remotion Video
 
-Adaptado de github.com/remotion-dev/skills (metodologia resumida com palavras próprias). O Remotion em si tem licença própria, não é MIT: uso comercial pode exigir licença paga conforme tamanho da empresa e uso. Avise o usuário e confira os termos atuais em remotion.dev antes de uso comercial para clientes. Nunca compre licença nem abra checkout sem aprovação explícita.
+Adaptado de github.com/remotion-dev/skills (metodologia resumida com palavras próprias). A seção de direção e revisão incorpora, adaptado e com palavras próprias, método de direção de vídeo de github.com/Leonxlnx/cinetic (skill cinetic-studio, licença MIT): só o método entrou; scripts, dependências, catálogo de áudio de terceiros e kit Remotion de lá ficaram fora. O Remotion em si tem licença própria, não é MIT: uso comercial pode exigir licença paga conforme tamanho da empresa e uso. Avise o usuário e confira os termos atuais em remotion.dev antes de uso comercial para clientes. Nunca compre licença nem abra checkout sem aprovação explícita.
 
 ## Quando usar
 
@@ -78,8 +78,51 @@ Evidência que manda no desenho: tempo assistido, envios por alcance e saída an
 18. **Print comentado à mão** — print real com setas/círculos/rabiscos animados como desenhados na hora, zoom no ponto crítico. 28–36s. Golpe, LGPD, configuração, notícia.
 19. **Ranking em escada** — 3–4 opções sobem degraus com selo serve/depende/evita, vencedora para um cenário nomeado, ressalva honesta. 30–40s. Ferramenta, IA, backup.
 20. **Cronômetro de tarefa real** — cronômetro no topo, tarefa em tela real com jump cuts só nos tempos mortos, tempo final grande, quando vale e quando não vale. 26–32s. Ferramenta, automação, manutenção.
-21. **Diário de experimento** — bastidor real com selo Dia/Teste, resultado ou fracasso primeiro, erro, ajuste, aprendizado, próximo teste; aqui pode usar "eu". 30–40s. Motivação, decisão, projeto próprio.
+21. **Diário de experimento** — registro do teste com selo Dia/Teste, resultado ou fracasso primeiro, erro, ajuste, aprendizado, próximo teste; aqui pode usar "eu". 30–40s. Motivação, decisão, projeto próprio.
 22. **Stitch de análise** — trecho curto do outro (creditado, sem republicar inteiro) congela e encolhe, entra análise com prova em tela/documento. 28–35s. Notícia quente, IA, LGPD.
 23. **Mapa de risco em semáforo** — cartões verde ok / amarelo atenção / vermelho pontual para e confere, regra simples de decisão no fim. 28–33s. LGPD, compartilhamento, WhatsApp, backup.
 
 Teste de 2 semanas (10 vídeos, seg–sex, rodízio sem repetir modelo seguido): semana 1 descoberta (prova em 3 cliques, lupa de evidência, loop de frase, fluxo que se desenha, checklist com progresso); semana 2 confirmação (print comentado, ranking em escada, diário de experimento, repetir os 2 melhores da semana 1 em tema diferente, um deles com ±10s). Em 2 vídeos, testar gancho A erro/conflito × B resultado/prova mantendo o resto igual (Trial Reels se elegível).
+
+## Direção e revisão (método adaptado do Cinetic Studio)
+
+Camada de direção por cima dos motions, traduzida para vídeo curto vertical: 1080x1920, 28–45s, gancho com prova nos 3 primeiros segundos, legenda baixa em blocos de 2–4 palavras na área segura, narração com texto falado fonético separado da legenda (skill pronuncia_pt_br_tts e o seu dicionário de pronúncia antes de qualquer áudio), voz definida no contexto da marca, rodízio de modelos sem repetir em dois vídeos seguidos do mesmo perfil, identidades visuais nunca misturadas, sem promessa de ganho e sem cobrar bastidor real de quem não quer aparecer: a prova vem de arte na marca, tela de teste, número real e checklist.
+
+### 1. Ensaio só das palavras, antes de gerar a voz
+
+- Antes de mandar qualquer texto para a voz, ler o roteiro em voz alta, no ritmo planejado do vídeo, sem imagem nenhuma. Se ouvindo só as palavras não dá para explicar a ideia para um amigo, o roteiro volta para a mesa: linguagem simples, exemplo concreto, ponto confuso reexplicado de outro jeito.
+- Cortar toda frase que só anuncia a próxima cena sem entregar nada. Cada frase ou prova, ou explica, ou vira a chave do vídeo.
+- O texto falado fonético continua separado da legenda e só nasce depois que o roteiro passa no ensaio, calibrado pela pronuncia_pt_br_tts e pelo dicionário de pronúncia.
+
+### 2. Regra visual única por vídeo
+
+- Escolher uma ideia visual por vídeo e desenvolvê-la de 2–3 jeitos dentro do motion escolhido, em vez de trocar de efeito a cada cena.
+- A regra visual serve à prova, nunca substitui: cena gerada é metáfora/transição, prova de ferramenta, sistema, documento ou conformidade continua em tela real, número real ou checklist.
+- Mudança visual a cada 2–4s seguindo a ideia ou o clique, não por relógio, e nada de imagem fixa com zoom lento disfarçando cena parada.
+
+### 3. Som antes de travar o corte
+
+- Escolher trilha e efeitos antes do corte final, não como fundo jogado depois. A virada do vídeo ganha marca sonora pensada, e pelo menos um momento de silêncio intencional entra de propósito, geralmente logo antes da prova ou do fechamento.
+- Só entra áudio com direito de uso conferido para o destino. Catálogo de música/efeito de terceiro sem conferência por vídeo não entra.
+- Conferir o áudio final em mono e na caixa pequena do celular, com a voz sempre na frente da trilha.
+
+### 4. Revisão de ritmo do corte
+
+- Com a primeira versão pronta, olhar a folha de frames e marcar todo trecho acima de ~2s sem mudança visual de verdade: ou aperta o corte, ou a pausa tem justificativa escrita (respiro antes da prova, lista parada para print/salvamento, fechamento com a marca).
+- Comparar a janela mais parada com o trecho mais vivo do próprio vídeo: se a diferença salta aos olhos, o trecho parado perde tempo ou ganha a segunda variação da regra visual única.
+- Os 3 primeiros segundos continuam com prova, erro, resultado ou conflito na imagem, no texto da tela e na narração; revisão de ritmo nunca enfraquece o gancho.
+
+### 5. Checklist de revisão do arquivo final
+
+Revisar o arquivo exportado, não o projeto, nesta ordem:
+
+1. Assistir no mudo, em largura de celular: dá para dizer em uma frase a promessa da abertura, a prova do meio e o motivo de lembrar no fim? Legenda baixa legível em blocos de 2–4 palavras, dentro da área segura, sem cobrir a prova?
+2. Assistir com som: pronúncia conferida nas palavras de risco, trilha atrás da voz, silêncio intencional no lugar certo, áudio entendível em mono/caixa do celular?
+3. Conferir emendas entre cenas: nenhum corte sem intenção, nenhum frame preto ou repetido, nenhuma cena parada acima de ~2s sem justificativa da revisão de ritmo.
+4. Fechamento parado de 1–1,5s com a marca original, sem redesenhar logo e sem misturar identidades, tempo de registrar quem fez e, no checklist, tirar o print.
+5. Conferir com ffprobe duração, resolução e áudio presente antes de entregar, dizendo o que foi testado.
+
+### 6. Estudo de referência com registro
+
+- Quando um vídeo de referência funcionar, registrar em anotação curta: em que segundo o olho lê a promessa, quando o detalhe novo aparece, onde a virada acontece e qual som ou corte marca a virada. Repertório se guarda como tempo e função, nunca copiando a cena, o texto ou a arte do outro.
+- Formato só vira modelo da casa depois de funcionar em 2 temas diferentes, medido contra a mediana dos últimos 10 vídeos de duração parecida.

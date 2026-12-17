@@ -28,6 +28,7 @@ na incorporação e nenhum instalador foi rodado.
 | 19 | github.com/coreyhaines31/marketingskills (skills lead-magnets e free-tools) | isca_gratuita_ferramenta | MIT | Incorporada. Isca e ferramenta gratuita com consentimento e LGPD, ligando a fluxo de palavra-chave por DM e a ferramenta gratuita limitada; sem spam nem promessa milagrosa |
 | 20 | github.com/coreyhaines31/marketingskills (skills onboarding e churn-prevention) | onboarding_retencao_assinatura | MIT | Incorporada. Primeiro valor rápido, checklist de implantação e prevenção de cancelamento sem dark pattern, para sistemas por assinatura e serviço recorrente |
 | 21 | github.com/coreyhaines31/marketingskills (skills analytics e ab-testing) | medicao_testes_ab | MIT | Incorporada. Hipótese escrita antes, métrica principal e de guarda, decisão contra a mediana da própria conta e sinal qualitativo valendo com número pequeno; sem significância inventada |
+| 22 | github.com/Leonxlnx/cinetic (skill cinetic-studio) | remotion_video (atualizada, sem skill nova) | MIT | Incorporado só o método de direção/revisão adaptado com palavras próprias para vídeo curto vertical: ensaio só das palavras antes da voz, regra visual única por vídeo, som antes de travar o corte, revisão de ritmo, checklist do arquivo final e estudo de referência com registro. Fora: scripts e dependências do repo, catálogo de músicas/efeitos de terceiros, kit Remotion dele, padrão horizontal sem narração e motor de renderização alternativo. Nenhum script executado, nada instalado |
 
 ## Ambiente e licenças
 
