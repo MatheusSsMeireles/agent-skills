@@ -1,0 +1,5 @@
+name: "animacao_fundamentos_ciclos"
+title: "Fundamentos de animação e ciclos"
+description: "Fundamentos de animação de personagem e ciclos de vida, respiração, piscar, idle, gestos, fala e andar, com timing, spacing, easing, antecipação e follow-through em números práticos para reel vertical. Use para personagem parado demais, boneco duro, ciclo idle, piscada, gesto ou atuação."
+category: "Business"
+include_in_prompt: false

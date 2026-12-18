@@ -38,7 +38,7 @@ O instalador pergunta em qual agente quer instalar. Para pegar qualquer outra sk
 
 ### 2. Todas, menos advocacia e contabilidade
 
-As outras 36 skills da coleção, sem as 4 setoriais de advocacia e contabilidade:
+As outras 43 skills da coleção, sem as 4 setoriais de advocacia e contabilidade:
 
 ```bash
 npx skills add MatheusSsMeireles/agent-skills --skill \
@@ -52,10 +52,24 @@ npx skills add MatheusSsMeireles/agent-skills --skill \
   pos_venda_retencao pptx_presentations principio_kiss_desenvolver \
   pronuncia_pt_br_tts prototype_verification remotion_video seo_tecnico_schema \
   social_publishing_brand_assets subscription_audit tecnica_feynman_explicar \
-  universal_network_architect web_motion_gsap_lottie webapp_testing_playwright
+  universal_network_architect web_motion_gsap_lottie webapp_testing_playwright \
+  motion_personagem_orquestrador animacao_fundamentos_ciclos \
+  personagem_design_consistencia avatar_pessoa_foto_lgpd rigging_animacao_2d \
+  lip_sync_visemas_ptbr direcao_cena_motion_reels
 ```
 
-### 3. Só as pastas, sem instalar ferramenta
+### 3. Só a suíte de motion e personagem
+
+Sete skills que trabalham juntas: uma regente que escolhe quais suportes entram e seis de suporte (fundamentos e ciclos, design de personagem, avatar de pessoa com LGPD, rigging 2D, lip sync pt-BR e direção de cena para reels):
+
+```bash
+npx skills add MatheusSsMeireles/agent-skills --skill \
+  motion_personagem_orquestrador animacao_fundamentos_ciclos \
+  personagem_design_consistencia avatar_pessoa_foto_lgpd rigging_animacao_2d \
+  lip_sync_visemas_ptbr direcao_cena_motion_reels
+```
+
+### 4. Só as pastas, sem instalar ferramenta
 
 Baixar só as duas pastas de advocacia, com o Git:
 
@@ -83,7 +97,7 @@ rm -rf skills/tecnica-feynman-advocacia skills/principio-kiss-advocacia skills/t
 
 Depois, copie as pastas baixadas para o diretório de skills do seu agente.
 
-### 4. A coleção inteira
+### 5. A coleção inteira
 
 ```bash
 npx skills add MatheusSsMeireles/agent-skills
@@ -95,7 +109,7 @@ Ou clone o repositório completo:
 git clone https://github.com/MatheusSsMeireles/agent-skills.git
 ```
 
-## Índice das 40 skills
+## Índice das 47 skills
 
 ### Método de trabalho
 
@@ -137,6 +151,18 @@ git clone https://github.com/MatheusSsMeireles/agent-skills.git
 - [`anatomy_explainer`](skills/anatomy_explainer/SKILL.md) — **Anatomy Explainer**. Explicar como algo funciona desenhando a máquina isométrica que faz aquilo, interativa e com números verdadeiros. Use para explicar como funciona, diagrama explicativo, ilustracao tecnica, figura interativa, anatomy, explainer.
 - [`blender_3d_pipeline`](skills/blender_3d_pipeline/SKILL.md) — **Blender 3D Pipeline**. Planejar e executar cenas 3D no Blender por script Python, com modelagem, material, luz, câmera, render e exportação. Use para blender, 3d, render 3d, mascote 3d, cena tridimensional, modelagem.
 - [`pptx_presentations`](skills/pptx_presentations/SKILL.md) — **Apresentações PPTX**. Criar, editar e analisar apresentações PowerPoint com estrutura, design e verificação visual dos slides. Use para pptx, apresentacao, slides, deck comercial, proposta em slides, powerpoint.
+
+### Motion, personagem e avatar
+
+Suíte de sete skills: a primeira é a regente, que classifica o caso e decide quais suportes entram e em que ordem. Pegar só a suíte: veja [Pegar só um conjunto](#pegar-só-um-conjunto).
+
+- [`motion_personagem_orquestrador`](skills/motion_personagem_orquestrador/SKILL.md) — **Motion e personagem — orquestrador**. Orquestrar motion design e animação de personagem, mascote, avatar de pessoa ou foto animada, escolhendo quais skills de suporte entram em cada caso e em que ordem, do roteiro ao arquivo final revisado. Traz base de conhecimento, fontes/ferramentas e locais para aprender em `references/`.
+- [`animacao_fundamentos_ciclos`](skills/animacao_fundamentos_ciclos/SKILL.md) — **Fundamentos de animação e ciclos**. Os 12 princípios aplicados a mascote falante, timing, spacing, easing e ciclos com números: respiração, piscar em relógio próprio, gestos e atuação de fala além da boca.
+- [`personagem_design_consistencia`](skills/personagem_design_consistencia/SKILL.md) — **Design de personagem e consistência**. Silhueta legível, folha de personagem completa com turnaround, expressões, bocas e proporção, traços fixos × flexíveis, imagem-âncora e personagem na zona segura do vídeo vertical.
+- [`avatar_pessoa_foto_lgpd`](skills/avatar_pessoa_foto_lgpd/SKILL.md) — **Avatar de pessoa e foto com LGPD**. Entra primeiro quando é pessoa real: foto animada × avatar estilizado × 3D × IA, vale da estranheza, autorização específica, minimização, revogação e linha vermelha para terceiro e menor. Apoio operacional, não parecer jurídico.
+- [`rigging_animacao_2d`](skills/rigging_animacao_2d/SKILL.md) — **Rigging e animação 2D**. Cut-out × malha × quadro a quadro por responsabilidade de movimento, peças com sobra escondida, pivôs anatômicos, hierarquia, biblioteca de poses e entrega determinística por quadro.
+- [`lip_sync_visemas_ptbr`](skills/lip_sync_visemas_ptbr/SKILL.md) — **Lip sync e visemas em pt-BR**. Folha de 9 bocas A–H/X, tabela fonema→visema do português brasileiro, coarticulação, timing com a boca chegando antes do som e pipeline de três textos: legenda, texto falado e alinhamento.
+- [`direcao_cena_motion_reels`](skills/direcao_cena_motion_reels/SKILL.md) — **Direção de cena e motion para reels**. Regra visual única, staging, enquadramento e zona segura, câmera com motivo, legenda, som antes do corte, matriz de escolha de stack e auditoria de motion.
 
 ### Sistemas, infraestrutura e operação
 

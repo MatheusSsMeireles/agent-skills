@@ -1,0 +1,5 @@
+name: "rigging_animacao_2d"
+title: "Rigging e animação 2D de personagem"
+description: "Montar rig 2D reutilizável de personagem ou mascote a partir da arte aprovada, com peças separadas, pivôs, hierarquia, ossos, malha, pesos, biblioteca de poses e rosto, e entrega determinística por quadro para Remotion. Use para rig de personagem, mascote articulado, puppet 2D, partes do corpo, pivô ou personagem que dobra errado."
+category: "Business"
+include_in_prompt: false

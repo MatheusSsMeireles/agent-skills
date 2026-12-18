@@ -1,0 +1,5 @@
+name: "personagem_design_consistencia"
+title: "Criação de personagem e consistência"
+description: "Criar personagem ou mascote legível em tela pequena e manter o mesmo personagem em todas as cenas, com folha de personagem, turnaround, expressões, bocas, patas, proporções, cores e imagem-âncora. Use para criar mascote, redesenhar personagem, folha de personagem ou corrigir personagem que muda a cada vídeo."
+category: "Business"
+include_in_prompt: false

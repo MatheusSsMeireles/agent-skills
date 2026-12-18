@@ -1,0 +1,5 @@
+name: "lip_sync_visemas_ptbr"
+title: "Lip sync e visemas em pt-BR"
+description: "Sincronizar boca de personagem ou mascote com narração em português brasileiro, com folha de 9 visemas, tabela fonema para visema pt-BR, timing de fechamento e coarticulação, rotas de tempo a partir do áudio e checklist de revisão. Use para lip sync, boca falando, visema, mascote falante ou sincronizar fala."
+category: "Business"
+include_in_prompt: false

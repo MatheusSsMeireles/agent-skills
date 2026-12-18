@@ -30,6 +30,10 @@ na incorporação e nenhum instalador foi rodado.
 | 21 | github.com/coreyhaines31/marketingskills (skills analytics e ab-testing) | medicao_testes_ab | MIT | Incorporada. Hipótese escrita antes, métrica principal e de guarda, decisão contra a mediana da própria conta e sinal qualitativo valendo com número pequeno; sem significância inventada |
 | 22 | github.com/Leonxlnx/cinetic (skill cinetic-studio) | remotion_video (atualizada, sem skill nova) | MIT | Incorporado só o método de direção/revisão adaptado com palavras próprias para vídeo curto vertical: ensaio só das palavras antes da voz, regra visual única por vídeo, som antes de travar o corte, revisão de ritmo, checklist do arquivo final e estudo de referência com registro. Fora: scripts e dependências do repo, catálogo de músicas/efeitos de terceiros, kit Remotion dele, padrão horizontal sem narração e motor de renderização alternativo. Nenhum script executado, nada instalado |
 
+| 23 | github.com/calesthio/generative-media-skills (skill 2d-character-rig-animation) | rigging_animacao_2d (suíte motion_personagem_orquestrador) | MIT | Incorporado só o método adaptado com palavras próprias e enxugado para mascote 2D simples: decompor por responsabilidade de movimento, pivôs, cutout × substituição × malha, biblioteca de poses/rosto, handoff determinístico por quadro e QA de rig. Sem script, nada instalado |
+| 24 | github.com/frankxai/awesome-motion-design-agent-skills (skill motion-director) | motion_personagem_orquestrador + direcao_cena_motion_reels | CC0-1.0 | Incorporadas só duas ideias adaptadas com palavras próprias: matriz de escolha de stack pelo trabalho e auditoria de motion. Pacote, scripts, MCP, templates e funil comercial fora de propósito |
+| 25 | github.com/DanielSWolf/rhubarb-lip-sync (ferramenta, conjunto de bocas A–H/X) | lip_sync_visemas_ptbr | MIT; dados de lip sync gerados são do usuário | Método e conjunto de bocas incorporados adaptados, com tabela fonema pt-BR própria da pesquisa. Binário não instalado: instalar só com aprovação do usuário e teste do modo fonético em pt-BR; reconhecedor PocketSphinx é só inglês e fica fora |
+
 ## Ambiente e licenças
 
 - Confira as ferramentas instaladas antes de prometer execução: render,
@@ -45,4 +49,5 @@ na incorporação e nenhum instalador foi rodado.
 - frontend_ui_design + web_motion_gsap_lottie + webapp_testing_playwright: tela nova, movimento e prova em navegador.
 - generative_canvas_art + remotion_video: fundo e capa animados para post e reels.
 - blender_3d_pipeline + remotion_video: cena 3D do mascote montada com texto e logo.
+- motion_personagem_orquestrador + lip_sync_visemas_ptbr + pronuncia_pt_br_tts: mascote falante com boca sincronizada e pronúncia calibrada.
 - anatomy_explainer + marketing_growth: explicação visual de um serviço virando conteúdo.

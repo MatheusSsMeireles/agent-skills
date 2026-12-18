@@ -1,0 +1,5 @@
+name: "direcao_cena_motion_reels"
+title: "Direção de cena e motion para reels"
+description: "Dirigir cena de motion e reel com ou sem personagem, com regra visual única, staging, câmera, zona segura, legenda, som antes do corte, escolha de stack e auditoria de motion. Use para dirigir reel animado, cena com mascote, motion sem personagem, enquadramento, câmera ou revisão de ritmo."
+category: "Business"
+include_in_prompt: false
