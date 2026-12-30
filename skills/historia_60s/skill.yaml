@@ -1,0 +1,5 @@
+name: "historia_60s"
+title: "História em 60s"
+description: "Criar história animada curta de cerca de 60 segundos em vídeo vertical, com roteiro em cenas, folha de personagem, prompts por cena, narração em português e montagem com ffmpeg. Use para historia em 60 segundos, video curto de historia, lenda animada, fato curioso narrado, golpe famoso em video, conto animado curto."
+category: "Business"
+include_in_prompt: false

@@ -55,7 +55,7 @@ npx skills add MatheusSsMeireles/agent-skills --skill \
   universal_network_architect web_motion_gsap_lottie webapp_testing_playwright \
   motion_personagem_orquestrador animacao_fundamentos_ciclos \
   personagem_design_consistencia avatar_pessoa_foto_lgpd rigging_animacao_2d \
-  lip_sync_visemas_ptbr direcao_cena_motion_reels
+  lip_sync_visemas_ptbr direcao_cena_motion_reels historia_60s
 ```
 
 ### 3. Só a suíte de motion e personagem
@@ -109,7 +109,7 @@ Ou clone o repositório completo:
 git clone https://github.com/MatheusSsMeireles/agent-skills.git
 ```
 
-## Índice das 47 skills
+## Índice das 48 skills
 
 ### Método de trabalho
 
@@ -139,6 +139,7 @@ git clone https://github.com/MatheusSsMeireles/agent-skills.git
 - [`linkedin_posts`](skills/linkedin_posts/SKILL.md) — **LinkedIn Posts**. Posts de LinkedIn de perfil pessoal e de empresa, com marcas e vozes separadas, prova visual sem bastidor real cobrado, gancho nas duas primeiras linhas e link no primeiro comentário.
 - [`social_publishing_brand_assets`](skills/social_publishing_brand_assets/SKILL.md) — **Social Publishing Brand Assets and Media Checks**. Amendment to Social Publishing covering original brand files, per image verification, series video theme, voice, motion and caption checks, text box alignment, and exact profile surface confirmation before approval.
 - [`pronuncia_pt_br_tts`](skills/pronuncia_pt_br_tts/SKILL.md) — **Pronúncia pt-BR para TTS e narração**. Calibrar pronúncia de narração em português brasileiro antes de gerar áudio: texto falado fonético separado da legenda, siglas soletradas, estrangeirismos abrasileirados, nomes estrangeiros, números por extenso e teste da frase de risco. Use para pronúncia, narração, voz, TTS, reels falado, podcast e áudio em pt-BR.
+- [`historia_60s`](skills/historia_60s/SKILL.md) — **História em 60s**. História animada curta de cerca de 60 segundos em vídeo vertical: roteiro em cenas com gancho e virada, folha de personagem, regra do rosto, narração em português com pronúncia conferida, sincronia frase a frase e scripts próprios de pacote e montagem com ffmpeg.
 - [`remotion_video`](skills/remotion_video/SKILL.md) — **Remotion Video**. Criar e renderizar vídeos programáticos com Remotion e React, como reels, vinhetas, legendas animadas e vídeos de dados. Use para video programatico, remotion, reels animado, motion graphics em codigo, renderizar video, captions animadas.
 - [`seo_tecnico_schema`](skills/seo_tecnico_schema/SKILL.md) — **SEO técnico e dados estruturados**. Auditoria técnica de site (indexação, Search Console, velocidade, mobile, títulos, links internos, duplicidade e redirecionamentos) e schema de empresa, serviço, FAQ e produto, casando com a ai_seo e com o SEO tradicional no Google Search Console.
 - [`ai_seo`](skills/ai_seo/SKILL.md) — **AI SEO — visibilidade nas respostas de IA**. Fazer site, empresa e conteúdo serem citados nas respostas de IA (AI Overviews, ChatGPT, Perplexity, Gemini): medir citação atual, acesso de crawlers, bloco de resposta extraível, estrutura e schema, autoridade fora do site e correção do que a IA diz errado, sem promessa de aparecer.
